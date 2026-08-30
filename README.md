@@ -27,6 +27,10 @@ The project focuses on:
 - Delivery speed
 
 ---
+# 🖼️ Screenshots
+<img width="950" height="437" alt="image" src="https://github.com/user-attachments/assets/d35954e3-5800-41b8-876d-cbf0c7efce64" />
+<img width="946" height="478" alt="image" src="https://github.com/user-attachments/assets/8b683bda-e870-45f2-9869-ebf8d92aafd8" />
+<img width="938" height="408" alt="image" src="https://github.com/user-attachments/assets/fb473744-52c1-411b-90d3-99a8deb9adfe" />
 
 # 📊 Dataset
 
